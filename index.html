@@ -2007,7 +2007,7 @@
               <div class="selected-premiere">Performed by Ensemble Eins (Mihwa Park, soprano; Jiyeon Kim, percussion) at Hanyang University, Seoul (Apr. 2026) &amp; Studio Neue Musik Ensemble at HMDK Stuttgart (Nov. 2025).</div>
               <div class="selected-card-footer">
                 <button type="button" class="details-link-btn" data-open-media="han-puri-1">Details &amp; Notes</button>
-                <a href="https://www.youtube.com/watch?v=EHlrLUh1oeI" target="_blank" rel="noopener noreferrer" class="mono" style="color: var(--muted); font-size: 0.65rem;">
+                <a href="https://youtu.be/bgCgLvRaJoY" target="_blank" rel="noopener noreferrer" class="mono" style="color: var(--muted); font-size: 0.65rem;">
                   YouTube ↗
                 </a>
               </div>
@@ -2042,7 +2042,7 @@
               <div class="selected-premiere">Dedicated to &amp; premiered by Jiyeon Kim at Kumho Art Hall Yonsei, Seoul (Aug. 11, 2026); video filmed in Andong Hahoe Folk Village.</div>
               <div class="selected-card-footer">
                 <button type="button" class="details-link-btn" data-open-media="han-puri-2">Details &amp; Notes</button>
-                <a href="https://www.youtube.com/watch?v=8ff-PnnhtbE" target="_blank" rel="noopener noreferrer" class="mono" style="color: var(--muted); font-size: 0.65rem;">
+                <a href="https://youtu.be/PYyuIPQUoD0" target="_blank" rel="noopener noreferrer" class="mono" style="color: var(--muted); font-size: 0.65rem;">
                   YouTube ↗
                 </a>
               </div>
@@ -3307,10 +3307,9 @@
           broadcast: "8-Channel Live Electroacoustic Staging",
           note: "Inspired by Korean Gut ritual and texts of seven female independence activists imprisoned in Yeoksa Prison Cell No. 8, reframing collective memory through vocal, percussive, and 8-channel electroacoustic spatialization.",
           mediaType: "youtube",
-          youtubeId: "EHlrLUh1oeI",
-          mediaUrl: "https://www.youtube.com/watch?v=EHlrLUh1oeI",
-          secondaryUrl: "https://youtu.be/bgCgLvRaJoY",
-          secondaryLabel: "Alternate Recording ↗"
+          youtubeId: "bgCgLvRaJoY",
+          coverThumb: "https://i.ytimg.com/vi/EHlrLUh1oeI/hqdefault.jpg",
+          mediaUrl: "https://youtu.be/bgCgLvRaJoY"
         },
         {
           id: "han-puri-2",
@@ -3326,8 +3325,9 @@
           broadcast: "Arts Council Korea Commission Grant",
           note: "An audiovisual ritual work tracing tension, endurance, and release through solo percussion, spatial electronics, and film.",
           mediaType: "youtube",
-          youtubeId: "8ff-PnnhtbE",
-          mediaUrl: "https://www.youtube.com/watch?v=8ff-PnnhtbE"
+          youtubeId: "PYyuIPQUoD0",
+          coverThumb: "https://i.ytimg.com/vi/8ff-PnnhtbE/hqdefault.jpg",
+          mediaUrl: "https://youtu.be/PYyuIPQUoD0"
         },
         {
           id: "lichtspiele",
@@ -3704,7 +3704,7 @@
                  <img
                    data-yt-id="${w.youtubeId}"
                    data-fallback-thumb="${w.fallbackThumb || ""}"
-                   src="https://i.ytimg.com/vi/${w.youtubeId}/hqdefault.jpg"
+                   src="${w.coverThumb || `https://i.ytimg.com/vi/${w.youtubeId}/hqdefault.jpg`}"
                    alt="${w.title}"
                  />
                  <div class="yt-fallback-graphic">
