@@ -846,6 +846,107 @@
       border-color: var(--columbia);
     }
 
+    .selected-link-stack {
+      margin-top: 0.85rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .selected-link-row {
+      display: flex;
+      align-items: stretch;
+      gap: 0.4rem;
+    }
+
+    .work-link-main {
+      flex: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.45rem;
+      padding: 0.48rem 0.72rem;
+      border-radius: var(--radius);
+      background: var(--navy);
+      color: #FFFFFF;
+      border: 1px solid var(--navy);
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      transition: all var(--transition);
+    }
+
+    .work-link-main:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    [data-theme="dark"] .work-link-main {
+      background: var(--columbia);
+      color: #0B1526;
+      border-color: var(--columbia);
+    }
+
+    [data-theme="dark"] .work-link-main:hover {
+      background: #FFFFFF;
+      border-color: #FFFFFF;
+      color: #0B1526;
+    }
+
+    .work-link-sub {
+      flex: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.45rem;
+      padding: 0.44rem 0.72rem;
+      border-radius: var(--radius);
+      background: transparent;
+      color: var(--ink-secondary);
+      border: 1px solid var(--border-strong);
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      transition: all var(--transition);
+    }
+
+    .work-link-sub:hover {
+      border-color: var(--columbia-deep);
+      background: var(--bg-subtle);
+      color: var(--ink);
+    }
+
+    .work-link-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 0.62rem;
+      border-radius: var(--radius);
+      border: 1px solid var(--border-strong);
+      color: var(--columbia-deep);
+      font-family: var(--font-mono);
+      font-size: 0.64rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      transition: all var(--transition);
+      white-space: nowrap;
+    }
+
+    .work-link-icon:hover {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-color: var(--navy);
+    }
+
+    [data-theme="dark"] .work-link-icon:hover {
+      background: var(--columbia);
+      color: #0B1526;
+      border-color: var(--columbia);
+    }
+
     /* =========================================================================
        COMPLETE CATALOG OF WORKS (2027–2018)
        ========================================================================= */
@@ -3275,8 +3376,12 @@
           premiere: "World Premiere by HEM Ensemble, Haute école de musique de Genève, Geneva, Switzerland (June 2022).",
           broadcast: "Concert Recording · SoundCloud",
           note: "A concertante work contrasting incisive, percussive piano writing with volatile ensemble sonorities and saturated harmonic color.",
-          mediaType: "soundcloud",
-          mediaUrl: "https://soundcloud.com/kkdwzajwsuvi/rouge-la-couleur-provocante",
+          mediaType: "youtube",
+          youtubeId: "2AQl3lGPOIY",
+          mediaUrl: "https://youtu.be/2AQl3lGPOIY",
+          fullUrl: "https://soundcloud.com/kkdwzajwsuvi/rouge-la-couleur-provocante",
+          fullLabel: "Full Audio",
+          keepSoundCloudCover: true,
           visualEmbedUrl: "https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fkkdwzajwsuvi%2Frouge-la-couleur-provocante&color=%2313294b&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true"
         },
         {
@@ -3293,9 +3398,12 @@
           broadcast: "ORF Radio Broadcast",
           note: "Explores physical acoustic pressure, tactile timbral shifts, and spatial interplay between the full orchestral mass and an embedded solo string quartet.",
           mediaType: "youtube",
-          youtubeId: "TEfPvP44yWY",
+          youtubeId: "21ZOxSMfHLw",
+          coverThumb: "https://i.ytimg.com/vi/TEfPvP44yWY/hqdefault.jpg",
           fallbackThumb: "https://i.ytimg.com/vi/tPINeFe6bWI/hqdefault.jpg",
-          mediaUrl: "https://youtu.be/TEfPvP44yWY"
+          mediaUrl: "https://youtu.be/21ZOxSMfHLw",
+          fullUrl: "https://youtu.be/TEfPvP44yWY",
+          fullLabel: "Full Video"
         },
         {
           id: "han-puri-1",
@@ -3313,7 +3421,9 @@
           mediaType: "youtube",
           youtubeId: "bgCgLvRaJoY",
           coverThumb: "https://i.ytimg.com/vi/EHlrLUh1oeI/hqdefault.jpg",
-          mediaUrl: "https://youtu.be/bgCgLvRaJoY"
+          mediaUrl: "https://youtu.be/bgCgLvRaJoY",
+          fullUrl: "https://youtu.be/EHlrLUh1oeI",
+          fullLabel: "Full Video"
         },
         {
           id: "han-puri-2",
@@ -3329,9 +3439,11 @@
           broadcast: "Arts Council Korea Commission Grant",
           note: "An audiovisual ritual work tracing tension, endurance, and release through solo percussion, spatial electronics, and film.",
           mediaType: "youtube",
-          youtubeId: "PYyuIPQUoD0",
+          youtubeId: "PIghEnqbXsA",
           coverThumb: "https://i.ytimg.com/vi/8ff-PnnhtbE/hqdefault.jpg",
-          mediaUrl: "https://youtu.be/PYyuIPQUoD0"
+          mediaUrl: "https://youtu.be/PIghEnqbXsA",
+          fullUrl: "https://youtu.be/lapqAEvI3e8",
+          fullLabel: "Full Video"
         },
         {
           id: "lichtspiele",
@@ -3348,7 +3460,10 @@
           note: "Interdisciplinary light-and-sound performance exploring spatial dialogue between ensemble acoustics and real-time architectural lighting.",
           mediaType: "youtube",
           youtubeId: "CF82Ocn3ziM",
-          mediaUrl: "https://youtu.be/CF82Ocn3ziM"
+          coverThumb: "https://i.ytimg.com/vi/CF82Ocn3ziM/hqdefault.jpg",
+          mediaUrl: "https://youtu.be/CF82Ocn3ziM",
+          fullUrl: "https://youtu.be/VXXKxljhelg",
+          fullLabel: "Full Video"
         },
         {
           id: "melancholia",
@@ -3365,7 +3480,10 @@
           note: "Three-movement orchestral work balancing dense noise-inflected weight against fragile overtone resonance.",
           mediaType: "youtube",
           youtubeId: "aU7BdhOKdtU",
-          mediaUrl: "https://youtu.be/aU7BdhOKdtU"
+          coverThumb: "https://i.ytimg.com/vi/aU7BdhOKdtU/hqdefault.jpg",
+          mediaUrl: "https://youtu.be/aU7BdhOKdtU",
+          fullUrl: "https://on.soundcloud.com/GU1sYHDs8SB68beNGB",
+          fullLabel: "Full Audio"
         },
         {
           id: "le-rite-des-etoiles",
@@ -3692,7 +3810,7 @@
       const selected = SITE_DATA.mediaWorks.filter(w => w.selected);
 
       grid.innerHTML = selected.map(w => {
-        const isSC = w.mediaType === "soundcloud";
+        const isSC = Boolean(w.keepSoundCloudCover && w.visualEmbedUrl);
         const mediaMarkup = isSC
           ? `<div class="selected-media-box">
                <iframe
@@ -3705,7 +3823,7 @@
                <span class="selected-num-badge">${w.num}</span>
              </div>`
           : `<div class="selected-media-box">
-               <button type="button" class="selected-thumb-btn" data-open-media="${w.id}" aria-label="Watch ${w.title}">
+               <button type="button" class="selected-thumb-btn" data-open-media="${w.id}" aria-label="Watch Excerpt — ${w.title}">
                  <img
                    data-yt-id="${w.youtubeId}"
                    data-fallback-thumb="${w.fallbackThumb || ""}"
@@ -3714,11 +3832,11 @@
                  />
                  <div class="yt-fallback-graphic">
                    <span>${w.title}</span>
-                   <small class="mono" style="margin-top:0.35rem; color:#CBD5E1;">Click to Watch Performance</small>
+                   <small class="mono" style="margin-top:0.35rem; color:#CBD5E1;">Click to Watch Excerpt</small>
                  </div>
                  <div class="selected-scrim"></div>
                  <span class="selected-num-badge">${w.num}</span>
-                 <span class="selected-type-badge">YouTube Video</span>
+                 <span class="selected-type-badge">Excerpt</span>
                  <div class="selected-play-center">
                    <span class="play-circle" aria-hidden="true">
                      <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"></polygon></svg>
@@ -3738,11 +3856,25 @@
               <h3 class="selected-title">${w.title}</h3>
               <div class="selected-inst">${w.subtitle}</div>
               <div class="selected-premiere">${w.premiere}</div>
-              <div class="selected-card-footer">
-                <button type="button" class="details-link-btn" data-open-media="${w.id}">Details &amp; Notes</button>
-                <a href="${w.mediaUrl}" target="_blank" rel="noopener noreferrer" class="mono" style="color: var(--muted); font-size: 0.65rem;">
-                  ${isSC ? "SoundCloud ↗" : "YouTube ↗"}
-                </a>
+              <div class="selected-link-stack">
+                <div class="selected-link-row">
+                  <button type="button" class="work-link-main" data-open-media="${w.id}">
+                    <span>▶ Excerpt Video</span>
+                    <span>Play</span>
+                  </button>
+                  <a href="${w.mediaUrl}" target="_blank" rel="noopener noreferrer" class="work-link-icon" title="Open Excerpt on YouTube">
+                    YT ↗
+                  </a>
+                </div>
+                <div class="selected-link-row">
+                  <a href="${w.fullUrl}" target="_blank" rel="noopener noreferrer" class="work-link-sub">
+                    <span>${w.fullLabel}</span>
+                    <span>↗</span>
+                  </a>
+                  <button type="button" class="work-link-icon" data-open-media="${w.id}">
+                    Notes
+                  </button>
+                </div>
               </div>
             </div>
           </article>
@@ -3937,9 +4069,9 @@
 
         <div class="modal-actions">
           <a href="${w.mediaUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-            ${w.mediaType === "youtube" ? "Watch on YouTube ↗" : "Listen on SoundCloud ↗"}
+            ${w.fullUrl ? "Watch Excerpt on YouTube ↗" : (w.mediaType === "youtube" ? "Watch on YouTube ↗" : "Listen on SoundCloud ↗")}
           </a>
-          ${w.secondaryUrl ? `<a href="${w.secondaryUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-outline">${w.secondaryLabel}</a>` : ""}
+          ${w.fullUrl ? `<a href="${w.fullUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-outline">${w.fullLabel} ↗</a>` : ""}
           <a href="mailto:${SITE_DATA.email}?subject=${encodeURIComponent(`Score Inquiry: ${w.title}`)}" class="btn btn-accent-soft">
             Request Score via Email
           </a>
