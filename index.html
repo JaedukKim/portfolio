@@ -865,14 +865,15 @@
       align-items: center;
       justify-content: space-between;
       gap: 0.45rem;
-      padding: 0.48rem 0.72rem;
+      padding: 0.6rem 0.9rem;
       border-radius: var(--radius);
       background: var(--navy);
       color: #FFFFFF;
       border: 1px solid var(--navy);
       font-family: var(--font-mono);
-      font-size: 0.66rem;
-      letter-spacing: 0.06em;
+      font-size: 0.76rem;
+      font-weight: 500;
+      letter-spacing: 0.07em;
       text-transform: uppercase;
       transition: all var(--transition);
     }
@@ -923,13 +924,14 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 0 0.62rem;
+      padding: 0 0.85rem;
       border-radius: var(--radius);
       border: 1px solid var(--border-strong);
       color: var(--columbia-deep);
       font-family: var(--font-mono);
-      font-size: 0.64rem;
-      letter-spacing: 0.05em;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
       text-transform: uppercase;
       transition: all var(--transition);
       white-space: nowrap;
@@ -3480,7 +3482,8 @@
           note: "Three-movement orchestral work balancing dense noise-inflected weight against fragile overtone resonance.",
           mediaType: "youtube",
           youtubeId: "aU7BdhOKdtU",
-          coverThumb: "https://i.ytimg.com/vi/aU7BdhOKdtU/hqdefault.jpg",
+          coverThumb: "https://i.ytimg.com/vi/aU7BdhOKdtU/maxresdefault.jpg?v=2",
+          fallbackThumb: "https://i.ytimg.com/vi/aU7BdhOKdtU/hqdefault.jpg?v=2",
           mediaUrl: "https://youtu.be/aU7BdhOKdtU",
           fullUrl: "https://on.soundcloud.com/GU1sYHDs8SB68beNGB",
           fullLabel: "Full Audio"
@@ -3868,16 +3871,7 @@
               <div class="selected-premiere">${w.premiere}</div>
               <div class="selected-link-stack">
                 <div class="selected-link-row">
-                  <button type="button" class="work-link-main" data-open-media="${w.id}">
-                    <span>▶ Excerpt Video</span>
-                    <span>Play</span>
-                  </button>
-                  <a href="${w.mediaUrl}" target="_blank" rel="noopener noreferrer" class="work-link-icon" title="Open Excerpt on YouTube">
-                    YT ↗
-                  </a>
-                </div>
-                <div class="selected-link-row">
-                  <a href="${w.fullUrl}" target="_blank" rel="noopener noreferrer" class="work-link-sub">
+                  <a href="${w.fullUrl}" target="_blank" rel="noopener noreferrer" class="work-link-main">
                     <span>${w.fullLabel}</span>
                     <span>↗</span>
                   </a>
