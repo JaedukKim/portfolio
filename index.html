@@ -3816,11 +3816,21 @@
                <iframe
                  scrolling="no"
                  frameborder="no"
-                 allow="autoplay"
-                 title="${w.title} — SoundCloud Visual Player"
+                 tabindex="-1"
+                 style="pointer-events: none;"
+                 title="${w.title} — SoundCloud Visual Cover"
                  src="${w.visualEmbedUrl}"
                ></iframe>
-               <span class="selected-num-badge">${w.num}</span>
+               <button type="button" class="selected-thumb-btn" data-open-media="${w.id}" style="position: absolute; inset: 0; z-index: 4;" aria-label="Watch Excerpt — ${w.title}">
+                 <div class="selected-scrim" style="background: linear-gradient(180deg, rgba(11, 21, 38, 0.08) 0%, rgba(11, 21, 38, 0.34) 100%);"></div>
+                 <span class="selected-num-badge">${w.num}</span>
+                 <span class="selected-type-badge">Excerpt</span>
+                 <div class="selected-play-center">
+                   <span class="play-circle" aria-hidden="true">
+                     <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"></polygon></svg>
+                   </span>
+                 </div>
+               </button>
              </div>`
           : `<div class="selected-media-box">
                <button type="button" class="selected-thumb-btn" data-open-media="${w.id}" aria-label="Watch Excerpt — ${w.title}">
@@ -4036,7 +4046,7 @@
       const playerMarkup = w.mediaType === "youtube"
         ? `<div class="modal-video-wrap">
              <iframe
-               src="https://www.youtube-nocookie.com/embed/${w.youtubeId}?rel=0"
+               src="https://www.youtube-nocookie.com/embed/${w.youtubeId}?rel=0&autoplay=1"
                title="${w.title} — Performance Video"
                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                allowfullscreen
