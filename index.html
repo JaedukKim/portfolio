@@ -2559,6 +2559,227 @@
     }
   </style>
 
+
+  <style id="mobile-editorial-polish">
+    /* =========================================================================
+       MOBILE-ONLY EDITORIAL LAYOUT (<= 768px) — DESKTOP COMPLETELY UNTOUCHED
+       ========================================================================= */
+    @media (max-width: 768px) {
+      /* 1. Compact, always-legible top bar */
+      .navbar {
+        height: 64px !important;
+        background: rgba(7, 10, 16, 0.94) !important;
+        backdrop-filter: blur(14px) !important;
+        -webkit-backdrop-filter: blur(14px) !important;
+        border-bottom: 1px solid var(--border) !important;
+      }
+
+      .brand {
+        font-size: 1.02rem !important;
+        letter-spacing: 0.14em !important;
+      }
+
+      .brand-bar {
+        width: 16px !important;
+      }
+
+      .mobile-menu {
+        inset: 64px 0 0 0 !important;
+      }
+
+      /* 2. Split Hero: Clean top cinema slideshow + text neatly below (no face overlap) */
+      .hero {
+        display: flex !important;
+        flex-direction: column !important;
+        min-height: auto !important;
+        padding-top: 64px !important;
+        background: #070A10 !important;
+      }
+
+      .hero-media-stage {
+        position: relative !important;
+        inset: auto !important;
+        width: 100% !important;
+        aspect-ratio: 4 / 3 !important;
+        height: auto !important;
+        min-height: 270px !important;
+        max-height: 440px !important;
+        flex-shrink: 0 !important;
+      }
+
+      /* Remove heavy desktop left-side darkening; keep smooth bottom dissolve only */
+      .hero-cinema-scrim {
+        background:
+          linear-gradient(180deg, rgba(7, 10, 16, 0.22) 0%, rgba(7, 10, 16, 0.0) 32%, rgba(7, 10, 16, 0.35) 74%, #070A10 100%) !important;
+      }
+
+      /* Mobile-calibrated framing for all 5 slides (no side clipping) */
+      .hero-slide {
+        left: 0 !important;
+        width: 100% !important;
+        -webkit-mask-image: none !important;
+        mask-image: none !important;
+      }
+
+      .hero-slide img {
+        filter: contrast(1.04) brightness(0.94) saturate(0.96) !important;
+        transform: scale(1.0) !important;
+      }
+
+      .hero-slide.active img {
+        transform: scale(1.045) !important;
+      }
+
+      .hero-slide[data-slide-key="hero"] img {
+        object-position: 62% 26% !important;
+        transform-origin: 60% 30% !important;
+      }
+
+      .hero-slide[data-slide-key="hero_group"] img {
+        object-position: 54% 18% !important;
+        transform-origin: 54% 20% !important;
+      }
+
+      .hero-slide[data-slide-key="gallery1b"] img {
+        object-position: 50% 42% !important;
+        transform-origin: 50% 44% !important;
+      }
+
+      .hero-slide[data-slide-key="gallery2"] img {
+        object-position: 42% 24% !important;
+        transform-origin: 42% 26% !important;
+      }
+
+      .hero-slide[data-slide-key="gallery3"] img {
+        object-position: 18% 42% !important;
+        transform-origin: 18% 45% !important;
+        transform: scale(1.08) !important;
+      }
+
+      .hero-slide[data-slide-key="gallery3"].active img {
+        transform: scale(1.13) !important;
+      }
+
+      /* 3. Editorial Text Area below the photo */
+      .hero-overlay {
+        min-height: auto !important;
+        padding-top: 0.35rem !important;
+        padding-bottom: 2.4rem !important;
+        margin-top: -1.1rem !important;
+      }
+
+      .hero-editorial-main {
+        margin-bottom: 1.75rem !important;
+      }
+
+      .hero-eyebrow {
+        font-size: 0.76rem !important;
+        letter-spacing: 0.14em !important;
+        line-height: 1.45 !important;
+        margin-bottom: 0.65rem !important;
+      }
+
+      .hero-eyebrow::before {
+        width: 18px !important;
+      }
+
+      .hero-title {
+        font-size: clamp(2.35rem, 10.5vw, 3.2rem) !important;
+        letter-spacing: 0.08em !important;
+        margin-bottom: 0.95rem !important;
+      }
+
+      .hero-statement {
+        font-size: 0.91rem !important;
+        line-height: 1.68 !important;
+        margin-bottom: 1.45rem !important;
+      }
+
+      /* Clean thumb-friendly CTA grid */
+      .hero-ctas {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr !important;
+        gap: 0.6rem !important;
+      }
+
+      .hero-ctas .btn-primary {
+        grid-column: 1 / -1 !important;
+        width: 100% !important;
+        padding: 0.85rem 1rem !important;
+      }
+
+      .hero-ctas .btn-outline,
+      .hero-ctas .btn-accent-soft {
+        width: 100% !important;
+        padding: 0.76rem 0.75rem !important;
+        font-size: 0.68rem !important;
+      }
+
+      /* Highlights & slide indicator */
+      .hero-bottom-bar {
+        padding-top: 1.15rem !important;
+        gap: 1.15rem !important;
+      }
+
+      .hero-highlights-inline {
+        flex-direction: column !important;
+        gap: 0.85rem !important;
+        width: 100% !important;
+      }
+
+      .hero-meta-value {
+        font-size: 1.08rem !important;
+      }
+
+      .hero-slide-controls {
+        width: 100% !important;
+        flex-direction: row !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+        padding-top: 0.75rem !important;
+        border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+      }
+
+      .hero-slide-caption {
+        font-size: 0.58rem !important;
+        max-width: 60% !important;
+        overflow: hidden !important;
+        text-overflow: ellipsis !important;
+        white-space: nowrap !important;
+      }
+
+      .hero-slide-dot {
+        width: 18px !important;
+      }
+
+      .hero-slide-dot.active {
+        width: 30px !important;
+      }
+
+      /* 4. Tighter vertical rhythm & clean cards for lower sections on phone */
+      section.section {
+        padding: 3.5rem 0 !important;
+      }
+
+      .section-head {
+        margin-bottom: 1.85rem !important;
+      }
+
+      .selected-grid {
+        gap: 1.35rem !important;
+      }
+
+      .portrait-card {
+        max-width: 100% !important;
+      }
+
+      .contact-email {
+        font-size: 1.4rem !important;
+        word-break: break-all !important;
+      }
+    }
+  </style>
+
 </head>
 <body style="">
 
